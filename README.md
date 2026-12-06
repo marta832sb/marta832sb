@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hola! Soc la Marta
 
-<!--
-**marta832sb/marta832sb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Estudiant del sector informàtic
 
-Here are some ideas to get you started:
+Benvinguts al meu perfil de GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Soc una estudiant amb interès pel món de la informàtica i les noves tecnologies. M'agrada aprendre coses noves, descobrir eines i posar en pràctica els coneixements que vaig adquirint.
+
+## 💡 Àrees que m'interessen
+
+- 🖥️ Sistemes operatius.
+- 🔐 Ciberseguretat.
+- 🌐 Xarxes informàtiques.
+- 💻 Informàtica en general.
+
+✨ Sempre amb ganes d'aprendre alguna cosa nova!
